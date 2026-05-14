@@ -1,0 +1,7 @@
+{
+  "states": [
+    {"id": "day_dreaming", "label": "Day Dreaming"},
+    {"id": "overwhelm", "label": "Overwhelm"},
+    {"id": "distraction", "label": "Distraction"}
+  ]
+}

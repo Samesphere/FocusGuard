@@ -1,3 +1,4 @@
+python/
 node_modules/
 .env
 .env.local
@@ -9,3 +10,6 @@ node_modules/
 Thumbs.db
 Desktop.ini
 .vscode/settings.json
+__pycache__/
+*.pyc
+icons/
